@@ -1,0 +1,13 @@
+Product,Category,Region,Revenue,Units_Sold,Growth_Pct,Month_of_Peak,Status
+Pro Laptop X1,Electronics,North,98000,490,0.18,Dec,High
+"Smart TV 55""",Electronics,South,87000,290,0.12,Dec,High
+Denim Collection,Clothing,East,74000,1480,0.08,Dec,Moderate
+Office Chair,Furniture,West,62000,620,-0.03,Dec,Decline
+Coffee Beans 1kg,Food & Beverage,Central,55000,5500,0.22,Dec,High
+Wireless Mouse,Electronics,North,48000,1920,0.06,Dec,Moderate
+Winter Jacket,Clothing,South,41000,410,0.15,Dec,High
+Dining Table,Furniture,East,38000,190,-0.01,Dec,Decline
+Bluetooth Speaker,Electronics,West,33000,660,0.09,Dec,Moderate
+Organic Tea Set,Food & Beverage,Central,28000,1400,0.31,Dec,High
+Running Shoes,Clothing,North,25000,500,0.05,Dec,Moderate
+Desk Lamp,Furniture,South,19000,950,0.02,Dec,Moderate
